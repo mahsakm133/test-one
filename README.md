@@ -4,3 +4,4 @@
 
 - I learned how to clone a repository.
 - I am learning Git commands.
+- sina is a bad teacher
